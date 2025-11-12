@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>workspace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body style="font-family: 'Sora', sans-serif;" class=" min-h-screen flex flex-col">
+
+  <header class="flex flex-col justify-center">
+    <nav class="flex justify-between p-3 bg-gray-100 border-b-2 border-gray-400">
+      <img src="img/Vector-header.svg" alt="svg da agencia web">
+      <img src="img/user.png" alt=" user">
+    </nav>
+  </header>
+
+  
+  <div class="flex flex-1 min-h-0">
+    
+    <aside class="w-75 flex flex-col border-r-2 border-gray-400 p-5 h-screen sticky top-0 self-start">
+  <h3 class="text-2xl font-bold text-zinc-700 mb-8">Canal do Cliente</h3>
+  <ul>
+    <li>
+      <a href="#" class="text-gray-600 font-semibold mr-10 flex items-center gap-2 hover:text-blue-600 transition-all duration-300">
+        <i class="fa-solid fa-shop"></i> Loja de projetos <i class="fa-solid fa-angle-up"></i>
+      </a>
+      <ul>
+        <li>
+          <a href="index.html"
+            class="ml-8 block py-2 rounded-lg font-bold text-blue-900 transition-all duration-300
+                   hover:bg-blue-50 hover:pl-10 hover:text-blue-700
+                   focus:outline-none focus:ring-2 focus:ring-blue-500">
+            Dashboard
+          </a>
+        </li>
+        <li>
+          <a href="compras.html"
+            class="ml-8 block py-2 rounded-lg  transition-all duration-300
+                   hover:bg-blue-100 hover:pl-10 hover:text-blue-900 focus:outline-none focus:ring-2 focus:ring-blue-900">
+            Compra de Créditos
+          </a>
+        </li>
+        <li>
+          <a href="#" class="ml-8 block py-2 mb-4 rounded-lg transition-all duration-300
+                          hover:bg-blue-50 hover:pl-10 hover:text-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            Concluídos
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href="#" class="text-gray-600 flex items-center gap-2 hover:text-blue-600 transition-all duration-300 mb-2">
+        <i class="fa-solid fa-chart-pie"></i> Gestão de Projetos <i class="fa-solid fa-angle-down"></i>
+      </a>
+    </li>
+    <li>
+      <a href="#" class="text-gray-600 flex items-center gap-2 hover:text-blue-600 transition-all duration-300">
+        <i class="fa-solid fa-bullhorn"></i> Campanhas <i class="fa-solid fa-angle-down"></i>
+      </a>
+    </li>
+  </ul>
+</aside>
+    
+    
+    <main class="flex-1 max-w-[1024px] px-8 py-4 ml-8 mb-16">
+      <img src="img/banner.jpg" alt="banner" class="w-full rounded-xl mt-6">
+      <h1 class="text-2xl mb-4 font-semibold pt-6 text-left">
+        Compre pontos e distribua como quiser
+      </h1>
+      <section class="grid md:grid-cols-3 gap-6 w-full">
+        <div class="flex flex-col justify-between shadow-lg hover:-translate-y-1 transition-transform duration-300 p-6 rounded-2xl border border-gray-200 bg-white">
+          <img src="img/ponto.jpg" alt="ponto" class="rounded-lg mb-3">
+          <p class="mb-2 text-gray-600 text-base">
+            Desenvolvimento, consultoria ou UX/UI para seus projetos decolarem.
+          </p>
+          <h3 class="font-semibold flex justify-between items-center">
+            Comprar créditos
+            <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <p class="text-gray-600 mt-1">
+            5 créditos por R$10.000,00
+          </p>
+        </div>
+        <div class="flex flex-col justify-between shadow-lg hover:-translate-y-1 transition-transform duration-300 p-6 rounded-2xl border border-gray-200 bg-white">
+          <img src="img/ponto.png" alt="ponto" class="rounded-lg mb-3">
+          <p class="mb-2 text-gray-600 text-base">
+            Desenvolvimento de projeto de ponta a ponta, com nível de complexidade média com super desconto.
+          </p>
+          <h3 class="font-semibold flex justify-between items-center">
+            Comprar créditos
+            <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <p class="text-gray-600 mt-1">
+            21 créditos por R$120.000,00
+          </p>
+        </div>
+        <div class="flex flex-col justify-between shadow-lg hover:-translate-y-1 transition-transform duration-300 p-6 rounded-2xl border border-gray-200 bg-white">
+          <img src="img/ponto (1).jpg" alt="ponto" class="rounded-lg mb-3">
+          <p class="mb-2 text-gray-600 text-base">
+            Descontos cumulativos para projetos em Wordpress para 2025.
+          </p>
+          <h3 class="font-semibold flex justify-between items-center">
+            Comprar créditos
+            <i class="fa-solid fa-angle-right"></i>
+          </h3>
+          <p class="text-gray-600 mt-1">
+            21 créditos por R$12.000,00
+          </p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="border-t-2 pt-3 flex justify-end pl-8 pr-8 mb-6 border-gray-400 items-center">
+    <img src="img/Vector.svg" alt="vetor" class="h-8">
+  </footer>
+</body>
+</html>

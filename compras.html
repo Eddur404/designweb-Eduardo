@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>workspace</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<body style="font-family: 'Sora', sans-serif;" class=" min-h-screen flex flex-col">
+
+  <header class=" flex flex-col justify-center">
+    <nav class="flex justify-between p-3 bg-gray-100 border-b-2 border-gray-400">
+      <img src="img/Vector-header.svg" alt="svg da agencia web">
+      <img src="img/user.png" alt=" user">
+    </nav>
+  </header>
+
+  
+  <div class="flex flex-1 min-h-0">
+    
+    <aside class="w-75 flex flex-col border-r-2 border-gray-400 p-5 h-screen sticky top-0 self-start">
+  <h3 class="text-2xl font-bold text-zinc-700 mb-8">Canal do Cliente</h3>
+  <ul>
+    <li>
+      <a href="#" class="text-gray-600 font-semibold mr-10 flex items-center gap-2 hover:text-blue-600 transition-all duration-300">
+        <i class="fa-solid fa-shop"></i> Loja de projetos <i class="fa-solid fa-angle-up"></i>
+      </a>
+      <ul>
+        <li>
+          <a href="index.html"
+            class="ml-8 block py-2 rounded-lg transition-all duration-300
+                   hover:bg-blue-50 hover:pl-10 hover:text-blue-700
+                   focus:outline-none focus:ring-2 focus:ring-blue-500">
+            Dashboard
+          </a>
+        </li>
+        <li>
+          <a href="compras.html"
+            class="ml-8 block py-2 rounded-lg font-bold text-blue-900 transition-all duration-300
+                   hover:bg-blue-100 hover:pl-10 hover:text-blue-900 focus:outline-none focus:ring-2 focus:ring-blue-900">
+            Compra de Créditos
+          </a>
+        </li>
+        <li>
+          <a href="#" class="ml-8 block py-2 mb-4 rounded-lg transition-all duration-300
+                          hover:bg-blue-50 hover:pl-10 hover:text-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">
+            Concluídos
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a href="#" class="text-gray-600 flex items-center gap-2 hover:text-blue-600 transition-all duration-300 mb-2">
+        <i class="fa-solid fa-chart-pie"></i> Gestão de Projetos <i class="fa-solid fa-angle-down"></i>
+      </a>
+    </li>
+    <li>
+      <a href="#" class="text-gray-600 flex items-center gap-2 hover:text-blue-600 transition-all duration-300">
+        <i class="fa-solid fa-bullhorn"></i> Campanhas <i class="fa-solid fa-angle-down"></i>
+      </a>
+    </li>
+  </ul>
+</aside>
+
+    
+    <main class="flex-1 max-w-[1024px] px-8 py-4 ml-8">
+      <div class="border-b border-gray-400 mb-8">
+        <ul class="flex gap-4 mb-6">
+          <li class="underline"><a href="#">Loja de Projetos</a></li>
+          <li>></li>
+          <li class="underline"><a href="#">Comprar Créditos</a></li>
+          <li>></li>
+          <li class="text-gray-500"><a href="#">Compra de créditos</a></li>
+        </ul>
+
+        <h1 class="font-bold text-2xl mb-4">Compra de pontos base</h1>
+
+      </div>
+
+      <section class="grid grid-cols-3 gap-4">
+      
+  <div class="col-span-2 bg-gray-100 p-6 rounded-xl">
+      <h1 class="font-bold text-md mb-4">Limite mensal</h1>
+    <p class="text-sm mb-4">Confira a quantidade de pontos disponível para compra</p>
+  <div class="w-full h-2 bg-gray-200 rounded-full flex">
+    <div class="bg-blue-800 h-2 rounded-l-full" style="width: 70%"></div>
+    <div class="bg-cyan-400 h-2 " style="width: 15%"></div>
+    <div class="bg-gray-300 h-2 rounded-r-full" style="width: 15%"></div>
+  </div>
+  <div class="mt-4 flex justify-between">
+    <div>
+      <h1 class="text-sm text-gray-500">Comprado esse mês</h1>
+    <h1 class="text-sm font-bold">100 créditos</h1>
+    </div>
+    
+    <div class="text-right">
+      <h1 class="text-sm text-gray-500">Seu limite mensal</h1>
+    <h1 class="text-sm font-bold">2.000 créditos</h1>
+    </div>
+    
+  </div>
+  </div>
+
+  <div class="col-span-1 bg-gray-100 p-6 rounded-xl">
+    <h1 class="font-bold text-md mb-4">Informações</h1>
+    <p class="text-sm mb-2"><i class="fa-solid fa-wallet text-blue-800"></i> Valor mínimo de <strong>100 créditos</strong></p>
+    <p class="text-sm mb-2"><i class="fa-solid fa-calendar-days text-blue-800"></i> Validade <strong>24 meses</strong></p>
+    <p class="text-sm"><i class="fa-solid fa-money-bill-transfer text-blue-800"></i> Limite de compra mensal <strong>2.000 créditos</strong></p>
+  </div>
+
+  <div class="col-span-3 bg-gray-100 p-6 rounded-xl flex gap-4">
+    <div class="mr-16">
+      <h1 class="font-bold mb-6">Quantidade de créditos para compra</h1>
+      <p class="text-3xl"><i class="fa-solid fa-minus text-blue-800"></i>  <span class="px-16 mb-2 border-b-2"><strong>100</strong></span>  <i class="fa-solid fa-plus text-blue-800"></i></p>
+      <p class="text-[12px] text-gray-500 text-center mt-2">Digite o valor aproximado</p>
+    </div>
+
+    <div>
+      <h1 class="font-bold mb-6">Total em reais</h1>
+      <p class="text-3xl"><strong>R$20.000,00</strong></p>
+    </div>
+  </div>
+
+      </section>
+
+      <section>
+        <div class="py-4 border-b mb-4">
+          <h1 class="font-bold mt-8">Mais informações sobre o produto</h1>
+        </div>
+        <p class="text-[12px] text-gray-800 mb-16"><strong>ATENÇÃO:</strong> A transferência dos pontos comprados para programas parceiros (Milhas) depende da elegibilidade <br> do seu cartão de crédito. Consulte os cartões elegíveis na página do produto a partir do menu Viagens - <br> Programas Parceiros.</p>
+        
+      </section>
+
+    </main>
+
+  </div>
+
+  <footer class="border-t-2 pt-3 flex justify-between items-center mb-2 border-gray-400 px-8 h-[96px] ">
+    <div>
+      <a href="index.html" class="text-blue-900 font-semibold">Voltar ↩</a>
+    </div>
+
+    <div class="space-x-4">
+      <button class="text-blue-900 font-semibold border-2 border-blue-900 p-3 rounded-md w-64">Adicionar ao carrinho</button>
+      <button class="bg-blue-900 text-white p-3 rounded-md w-64">Continuar ➜</button>
+    </div>
+  </footer>
+</body>
+</html>
