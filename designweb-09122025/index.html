@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-br" 
+      x-data="{ 
+          tab: 'home', 
+          dark: false 
+      }"
+      :data-theme="dark ? 'dim' : 'winter'">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevPortfolio</title>
+<script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@latest/dist/full.min.css" rel="stylesheet">
+  <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="min-h-screen transition-colors">
+    <nav class="navbar bg-base-100 shadow-lg px-8">
+  <div class="flex-1 font-bold text-xl">DevPortfolio</div>
+  
+  <div class="flex-none gap-2">
+    <!-- Botão HOME -->
+    <button 
+      @click="tab = 'home'" 
+      class="btn btn-sm btn-ghost"
+      :class="{ 'btn-active': tab === 'home' }">
+      Home
+    </button>
+
+    <!-- Botão PROJETOS -->
+    <button 
+      @click="tab = 'projetos'" 
+      class="btn btn-sm btn-ghost"
+      :class="{ 'btn-active': tab === 'projetos' }">
+      Projetos
+    </button>
+
+        <!-- Botão SOBRE -->
+    <button 
+      @click="tab = 'sobre'" 
+      class="btn btn-sm btn-ghost"
+      :class="{ 'btn-active': tab === 'sobre' }">
+      Sobre
+    </button>
+
+            <!-- Botão CONTATO -->
+    <button 
+      @click="tab = 'contato'" 
+      class="btn btn-sm btn-ghost"
+      :class="{ 'btn-active': tab === 'contato' }">
+      Contato
+    </button>
+    
+    <!-- Botão de Mudar o Dark Mode -->
+    <input type="checkbox" class="toggle" 
+           x-model="dark" />
+  </div>
+</nav>
+
+<main class="p-10 max-w-5xl mx-auto">
+
+    <!-- SEÇÃO HOME -->
+    <div x-show="tab === 'home'" 
+         x-transition:enter.duration.500ms>
+         
+        <div class="hero min-h-[50vh] bg-base-200 rounded-box">
+            <div class="hero-content text-center">
+                <div class="max-w-md">
+                    <h1 class="text-5xl font-bold">Olá, eu sou Dev</h1>
+                    <button @click="tab = 'contato'" 
+                            class="btn btn-primary mt-6">
+                        Fale Comigo
+                    </button>
+                <div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Outras seções (Projetos, Contato)... -->
+</main>
+
+<section class="p-10 max-w-5xl mx-auto">
+    <div x-show="tab === 'projetos'" 
+         x-transition:enter.duration.500ms>
+         
+<div class="card bg-base-100 shadow-xl" x-data="{ modal: false }">
+  <div class="card-body">
+    <h2 class="card-title">Projeto Dashboard-version-1.0</h2>
+    <img src="img/workspace.jpg" alt="" class="rounded-lg">
+    <button @click="modal = true" class="btn btn-primary">Ver</button>
+  </div>
+
+  <!-- O MODAL -->
+  <div x-show="modal" 
+       class="fixed inset-0 bg-black/80 flex justify-center items-center z-50"
+       x-transition.opacity>
+       
+       <div @click.outside="modal = false" 
+            class="bg-base-100 p-8 rounded-lg w-[400px] ">
+          <h3 class="text-blue-600 mb-3">Detalhes...</h3>
+          <p class="break-normal mb-3">Este projeto de landing page foi desenvolvido para a Agência Web, com o objetivo de apresentar seus serviços de forma clara, moderna e funcional. O foco principal foi criar uma estrutura leve, visualmente atrativa e otimizada para conversão, garantindo uma experiência simples e direta para o usuário.</p>
+          <a href="https://github.com/Eddur404/designweb-Eduardo/tree/dashboard-version-1.0" class="font-bold"><i class="fa-brands fa-github"></i> Veja o repositório</a>
+          <button @click="modal = false" class="btn ml-4 ">X</button>
+       </div>
+  </div>
+</div>
+
+    </div>
+</section>
+
+<!-- SEÇÃO SOBRE -->
+<section class="p-10 max-w-5xl mx-auto">
+    <div x-show="tab === 'sobre'" 
+         x-transition:enter.duration.500ms>
+<div class="card lg:card-side bg-base-100 shadow-sm">
+  <figure>
+    <img
+      src="img/Anklager_.jfif"
+      alt="Album"  class="rounded-lg"/>
+  </figure>
+  <div class="card-body">
+    <h2 class="card-title">Olá, eu me chamo Eduardo!</h2>
+    <p class="break-normal">Sou aluno do IFRN no curso de Informática para Internet e atuo principalmente na área de front-end. Tenho facilidade com design e gosto de criar interfaces modernas, acessíveis e bem estruturadas. Busco sempre unir criatividade e funcionalidade para desenvolver experiências que realmente façam sentido para o usuário. Estou em constante aprendizado e aberto a novos desafios na área de desenvolvimento web.</p>
+    <div class="card-actions justify-end">
+      <button class="btn btn-primary">Minhas redes</button>
+    </div>
+  </div>
+</div>
+    </div>
+</section>
+
+<!-- SEÇÃO CONTATO -->
+ <section class="p-10 max-w-5xl mx-auto">
+      <div x-show="tab === 'contato'" 
+         x-transition:enter.duration.500ms>
+         <div class="min-h-screen flex items-center justify-center bg-base-200">
+  <div class="w-full max-w-md bg-white rounded-2xl shadow-lg p-6">
+    <h2 class="text-2xl font-semibold text-slate-900 mb-1">
+      Entre em contato comigo
+    </h2>
+    <p class="text-sm text-slate-500 mb-6">
+      Preencha os campos abaixo e envie sua mensagem.
+    </p>
+
+    <form class="space-y-4">
+      <!-- Campo 1 -->
+      <div>
+        <label class="block text-sm font-medium text-slate-700 mb-1">
+          Assunto
+        </label>
+        <input
+          type="text"
+          placeholder="Digite o assunto"
+          class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500"
+        />
+      </div>
+
+
+      <div>
+        <label class="block text-sm font-medium text-slate-700 mb-1">
+          Mensagem
+        </label>
+        <textarea
+          rows="4"
+          placeholder="Digite sua mensagem"
+          class="w-full rounded-lg border border-slate-300 px-3 py-2 text-sm resize-none focus:outline-none focus:ring-2 focus:ring-sky-500 focus:border-sky-500"
+        ></textarea>
+      </div>
+
+      <button
+        type="submit"
+        class="btn btn-primary mt-6"
+      >
+        Enviar
+      </button>
+    </form>
+  </div>
+</div>
+
+</div>
+    </div>
+ </section>
+
+</body>
+</html>
